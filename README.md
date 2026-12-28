@@ -4,6 +4,8 @@
 
 A small song card for Spotify that floats over World of Warcraft. It shows the current song, cover art and progress, with playback buttons, a volume bar and an optional audio analyzer. Windows 10 or 11, about 550 KB, no installer.
 
+**[Download TavernJukebox.exe](https://github.com/Valdstuff/tavern-jukebox/releases/latest/download/TavernJukebox.exe)** (latest release)
+
 Unofficial. Not affiliated with or endorsed by Spotify, Blizzard Entertainment or Winamp. "World of Warcraft" and "Spotify" are trademarks of their owners. The RetroAmp theme is a nod to the classic Winamp look and uses no Winamp code or assets.
 
 ## Requirements
@@ -44,7 +46,7 @@ Settings:
 
 ## Install and remove
 
-Tavern Jukebox is a single standalone program with nothing to install. Download `TavernJukebox.exe` from the releases page, put it in a folder of its own and run it. Settings are saved in `TavernJukebox.ini` next to the program. Right-click the card or the tray icon for Settings, Help & About, Start with Windows (off until you tick it) and Exit.
+Tavern Jukebox is a single standalone program with nothing to install. Download [`TavernJukebox.exe`](https://github.com/Valdstuff/tavern-jukebox/releases/latest/download/TavernJukebox.exe) (the latest [release](https://github.com/Valdstuff/tavern-jukebox/releases/latest)), put it in a folder of its own and run it. Settings are saved in `TavernJukebox.ini` next to the program. Right-click the card or the tray icon for Settings, Help & About, Start with Windows (off until you tick it) and Exit.
 
 To remove it, exit the program and delete its files. If you ticked Start with Windows, untick it first, because that adds one startup entry.
 
