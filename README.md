@@ -48,6 +48,8 @@ Settings:
 
 Tavern Jukebox is a single standalone program with nothing to install. Download [`TavernJukebox.exe`](https://github.com/Valdstuff/tavern-jukebox/releases/latest/download/TavernJukebox.exe) (the latest [release](https://github.com/Valdstuff/tavern-jukebox/releases/latest)), put it in a folder of its own and run it. Settings are saved in `TavernJukebox.ini` next to the program. Right-click the card or the tray icon for Settings, Help & About, Start with Windows (off until you tick it) and Exit.
 
+The exe is not code signed yet. Windows Defender SmartScreen may block it as an unrecognized app. If you choose to run it, click **More info**, then **Run anyway**. If that button is missing, right-click the file, open Properties and tick **Unblock** on the General tab.
+
 To remove it, exit the program and delete its files. If you ticked Start with Windows, untick it first, because that adds one startup entry.
 
 First-run defaults: Plain dark theme, cover art on, analyzer off, volume bar and playback buttons always visible, 85% opacity, grows from the bottom left, Start with Windows off.
