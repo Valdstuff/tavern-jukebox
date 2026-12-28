@@ -1,8 +1,8 @@
-# Tavern Jukebox
+# Tavern Jukebox, a music companion for World of Warcraft
 
 ![Tavern Jukebox](images/card.png)
 
-A small song card for Spotify that floats over World of Warcraft. It shows the current song, cover art and progress, with playback buttons, a volume bar and an optional audio analyzer. Windows 10 or 11, about 550 KB, no installer.
+A small Spotify overlay that shows what's playing and lets you control it without leaving the game. About 550 KB, no installer.
 
 **[Download TavernJukebox.exe](https://github.com/Valdstuff/tavern-jukebox/releases/latest/download/TavernJukebox.exe)** (latest release)
 
