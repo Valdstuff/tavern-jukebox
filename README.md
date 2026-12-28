@@ -54,6 +54,14 @@ To remove it, exit the program and delete its files. If you ticked Start with Wi
 
 First-run defaults: Plain dark theme, cover art on, analyzer off, volume bar and playback buttons always visible, 85% opacity, grows from the bottom left, Start with Windows off.
 
+## Code signing policy
+
+Releases are currently **not code signed**. The project has not applied for free code signing yet.
+
+- **Build:** every release exe is built by GitHub Actions from the source in this repository (`.github/workflows/build.yml`). A version tag creates a draft release; the maintainer publishes it by hand.
+- **Team:** [Valdstuff](https://github.com/Valdstuff) is the only author, reviewer and approver.
+- **Privacy:** this program does not send any information to other networked systems. It has no network code. It reads Spotify's now-playing state from Windows media controls, and the optional analyzer listens to Spotify's audio in memory only. It stores settings in `TavernJukebox.ini` next to the program.
+
 ## Build
 
 Requires Rust and the MinGW-w64 toolchain (the build script calls `x86_64-w64-mingw32-windres`).
