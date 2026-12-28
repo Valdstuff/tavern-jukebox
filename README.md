@@ -30,15 +30,9 @@ Themes:
 
 ![Themes](images/themes.png)
 
-Analyzer styles:
+Analyzer styles (Bars in the card, the other nine around it: Blocks, Dots, Filled curve, Line curve, Mirrored, Oscilloscope, Radial, Solid bars, Thin lines):
 
-| | |
-|---|---|
-| **Bars**<br>![Bars](images/analyzer-bars.gif) | **Blocks**<br>![Blocks](images/analyzer-blocks.gif) |
-| **Dots**<br>![Dots](images/analyzer-dots.gif) | **Filled curve**<br>![Filled curve](images/analyzer-filled_curve.gif) |
-| **Line curve**<br>![Line curve](images/analyzer-line_curve.gif) | **Mirrored**<br>![Mirrored](images/analyzer-mirrored.gif) |
-| **Oscilloscope**<br>![Oscilloscope](images/analyzer-oscilloscope.gif) | **Radial**<br>![Radial](images/analyzer-radial.gif) |
-| **Solid bars**<br>![Solid bars](images/analyzer-solid_bars.gif) | **Thin lines**<br>![Thin lines](images/analyzer-thin_lines.gif) |
+![Analyzer styles](images/analyzer-showcase.gif)
 
 Settings:
 
